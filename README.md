@@ -32,11 +32,13 @@ If you are using ChatGPT to generate copy, design prompts, or analyze meetup dat
 This file acts as the "Brain" and injects the Elastic Color System, Typography Rules, and core Neo-Brutalist design constraints directly into ChatGPT.
 
 **Magic Slash Commands! 🪄**
-Once loaded, you can talk to ChatGPT normally, or use these instant shortcuts:
-*   `/linkedin countdown` - Generates a countdown graphic layout + social copy.
-*   `/linkedin speakers` - Generates a speaker carousel layout + social copy.
-*   `/twitter announcement` - Generates a 16:9 banner layout + a short tweet.
-*   `/agenda` - Extracts and formats the schedule perfectly.
+Once loaded, you can talk to ChatGPT normally, or use these instant shortcuts to trigger specific design workflows. **You can even combine them!** (e.g., `/linkedin /countdown`):
+
+*   **📅 Event Lifecycle:** `/announcement`, `/countdown`, `/milestone`, `/recap`, `/thankyou`
+*   **📱 Social Formatting:** `/linkedin`, `/twitter`, `/ig-post`, `/ig-story`, `/slack`, `/discord`
+*   **👥 Components:** `/speaker`, `/agenda`, `/venue`, `/sponsor`, `/workshop`
+*   **💡 Interactive:** `/poll`, `/quiz`, `/qna`, `/networking`
+*   **🛠 Utility:** `/badge`, `/certificate`, `/seo`
 
 ### Method 2: Direct Local Generation (VS Code / CLI)
 If you have a JSON file containing your event data (see `schemas/event_schema.json`), you can generate a **Neo-Brutalist SVG Poster** directly on your machine without an external renderer!
