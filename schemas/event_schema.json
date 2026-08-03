@@ -1,0 +1,61 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Elastic User Group Event Schema",
+  "description": "Schema for validating meetup data before generating assets.",
+  "type": "object",
+  "required": [
+    "title",
+    "date",
+    "time",
+    "venue",
+    "city",
+    "user_group",
+    "poster_types"
+  ],
+  "properties": {
+    "title": { "type": "string" },
+    "description": { "type": "string" },
+    "date": { "type": "string", "format": "date" },
+    "time": { "type": "string" },
+    "venue": { "type": "string" },
+    "city": { "type": "string" },
+    "country": { "type": "string" },
+    "user_group": { 
+      "type": "string",
+      "enum": [
+        "Elastic User Group Gujarat",
+        "Elastic User Group Chennai",
+        "Elastic User Group Bangalore",
+        "Elastic User Group Mumbai",
+        "Elastic User Group Delhi"
+      ]
+    },
+    "speakers": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["name", "title"],
+        "properties": {
+          "name": { "type": "string" },
+          "title": { "type": "string" },
+          "photo_url": { "type": "string", "format": "uri" }
+        }
+      }
+    },
+    "registration_url": { "type": "string", "format": "uri" },
+    "poster_types": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "enum": [
+          "Event Announcement",
+          "Registration Open",
+          "Speaker Reveal",
+          "Venue Reveal",
+          "Countdown",
+          "Thank You"
+        ]
+      }
+    }
+  }
+}

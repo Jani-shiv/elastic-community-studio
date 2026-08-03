@@ -1,0 +1,48 @@
+{
+  "brand": {
+    "primary": {
+      "elastic_teal": "#00BFB3",
+      "elastic_yellow": "#FEC514",
+      "elastic_pink": "#F04E98",
+      "elastic_navy": "#0B1F3A",
+      "elastic_blue": "#2563EB"
+    },
+    "status": {
+      "success_green": "#22C55E",
+      "warning_orange": "#F97316"
+    },
+    "neutrals": {
+      "pure_white": "#FFFFFF",
+      "light_gray": "#F5F7FA",
+      "medium_gray": "#CBD5E1",
+      "dark_gray": "#475569",
+      "black": "#111827"
+    }
+  },
+  "backgrounds": {
+    "allowed": ["pure_white", "light_gray"],
+    "forbidden": ["dark_backgrounds"]
+  },
+  "typography": {
+    "headlines": ["elastic_navy", "black", "elastic_pink"],
+    "body": ["dark_gray"],
+    "captions": ["medium_gray", "dark_gray"],
+    "cta": [
+      { "text": "pure_white", "background": "elastic_navy" },
+      { "text": "pure_white", "background": "elastic_pink" },
+      { "text": "pure_white", "background": "elastic_blue" },
+      { "text": "black", "background": "elastic_yellow" }
+    ]
+  },
+  "accessibility": {
+    "min_contrast_ratio": 4.5,
+    "large_heading_preferred": 7.0,
+    "forbidden_combinations": [
+      { "foreground": "elastic_pink", "background": "elastic_yellow" },
+      { "foreground": "elastic_yellow", "background": "pure_white" },
+      { "foreground": "medium_gray", "background": "elastic_yellow" },
+      { "foreground": "dark_gray", "background": "elastic_yellow" },
+      { "foreground": "elastic_blue", "background": "elastic_pink" }
+    ]
+  }
+}
