@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://raw.githubusercontent.com/elastic/community-studio/main/assets/banners/main-banner.png" alt="Elastic Community Studio" width="100%">
+  <img src="./logo.png" alt="Elastic Community Studio" width="100%">
 
   # Elastic Community Studio 🎨
   
