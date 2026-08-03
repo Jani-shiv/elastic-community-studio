@@ -1,0 +1,26 @@
+{
+  "title": "Hands-On: Build Agentic Workflows and Searchable Apps",
+  "description": "Join us for a hands-on workshop to build searchable applications with agentic capabilities using Elasticsearch, Jina Embeddings, and the A2A protocol.",
+  "date": "2026-08-23",
+  "time": "10:00 - 14:00",
+  "venue": "TBA",
+  "city": "Ahmedabad, Gujarat",
+  "country": "India",
+  "user_group": "Elastic User Group Gujarat",
+  "speakers": [
+    {
+      "name": "Kartikay Sharma",
+      "title": "Host",
+      "photo_url": ""
+    },
+    {
+      "name": "Som",
+      "title": "Host",
+      "photo_url": ""
+    }
+  ],
+  "registration_url": "https://meetup.com/elastic-gujarat/",
+  "poster_types": [
+    "Event Announcement"
+  ]
+}
