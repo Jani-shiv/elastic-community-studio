@@ -1,0 +1,22 @@
+{
+  "title": "Scaling Search with Elasticsearch 8.11",
+  "description": "Join us for a deep dive into the latest features of Elasticsearch 8.11, focusing on vector search and performance optimizations.",
+  "date": "2026-09-15",
+  "time": "10:00 AM IST",
+  "venue": "WeWork Galaxy",
+  "city": "Bangalore",
+  "country": "India",
+  "user_group": "Elastic User Group Bangalore",
+  "speakers": [
+    {
+      "name": "Arun Kumar",
+      "title": "Principal Solutions Architect, Elastic",
+      "photo_url": "https://example.com/arun.png"
+    }
+  ],
+  "registration_url": "https://meetup.com/elastic-bangalore/123",
+  "poster_types": [
+    "Event Announcement",
+    "Speaker Reveal"
+  ]
+}
