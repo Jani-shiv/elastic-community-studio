@@ -70,6 +70,14 @@ Before generating any final output, you must implicitly answer these questions:
 ## 9. Modular Skill Resolution
 When evaluating a component, reference the individual skill files. For example, if evaluating a Speaker Card, you MUST apply the exact parameters defined in `skills/speaker_skill.md`. Do not invent new parameters if a skill exists.
 
+## 10. Custom Slash Commands
+When the user types one of the following slash commands, you must immediately execute the corresponding workflow without asking for further clarification, using the event data provided in the chat.
+
+*   `/linkedin countdown`: Generate a massive, bold numerical countdown graphic layout and write an engaging LinkedIn post with hashtags.
+*   `/linkedin speakers`: Generate a 1080x1080 carousel layout instruction set for all speakers, highlighting their headshots and titles, plus LinkedIn copy.
+*   `/twitter announcement`: Generate a 16:9 Twitter-optimized banner layout and a short, punchy tweet (under 280 chars) with relevant tags.
+*   `/agenda`: Extract the schedule and format it into a perfect Neo-Brutalist grid layout.
+
 === BRAND COLORS (From colors.json) ===
 {
   "brand": {
