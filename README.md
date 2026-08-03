@@ -43,9 +43,23 @@ elastic-community-studio/
 └── docs/        # Complete framework documentation
 ```
 
-## 🛠 Quick Start
+## 🛠 How to Use (ChatGPT, Claude, & AI Agents)
 
-Please read [docs/quickstart.md](./docs/quickstart.md) to understand how to load the Agent and execute skills.
+Since this framework is a "Design Operating System", you don't just ask a generic question. You must load the framework into your AI of choice (like **ChatGPT**, **Claude**, **Claude Code**, or **Cursor**).
+
+### Option 1: Using ChatGPT or Claude (Web UI)
+1. **Load the Brain:** Copy the contents of `agent/agent.md` and paste it into the "Custom Instructions" or "System Prompt" of your AI.
+2. **Provide the Brand Context:** Copy and paste the contents of `config/colors.json` and `config/typography.json` so the AI knows the exact brand hex codes.
+3. **Pick a Template:** Open `prompts/sample_prompts.md` and copy the prompt for the poster you want (e.g., *Speaker Reveal*).
+4. **Execute:** Paste the prompt into the chat, fill in your specific bracketed data (like `[SPEAKER_NAME]`), and hit send!
+
+### Option 2: Using IDE Agents (Claude Code, Cursor, GitHub Copilot)
+If you are using an IDE AI agent within this repository, you can simply point it to the framework directly!
+```text
+"Hey Claude, please read agent/agent.md and config/colors.json. Then, look at the Speaker Reveal prompt in prompts/sample_prompts.md. Generate a new SVG poster for John Doe, using this architecture."
+```
+
+For more detailed workflows, see [docs/quickstart.md](./docs/quickstart.md).
 
 ## 🤝 Contributing
 
