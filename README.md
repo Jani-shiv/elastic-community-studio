@@ -50,16 +50,37 @@ If you are using an IDE AI agent, simply point it to the framework directly:
 
 ## 🧩 How Skills Work & When To Use Them
 
-This repository contains over **60+ modular skills** inside the `skills/` folder. These are not just prompts; they are isolated design instructions.
+This repository contains over **60+ modular skills** inside the `skills/` folder. These are not just generic prompts; they are isolated, laser-focused design instructions. 
 
-**How the AI uses them:**
-The core agent automatically combines these skills based on what you are trying to generate. You don't need to manually read them all, but you should know they exist!
+The true power of the Elastic Community Studio is **Skill Combination**. The AI dynamically stitches these skills together based on the specific asset you request.
 
-*   **When generating a speaker card:** The AI pulls from `skills/speaker_skill.md` (for photo framing) and `skills/color_system_skill.md` (for brand colors).
-*   **When designing an agenda:** The AI pulls from `skills/schedule_skill.md` and `skills/grid_alignment_skill.md` to ensure perfect spacing.
-*   **When writing LinkedIn copy:** The AI pulls from `skills/copywriting_skill.md` and `skills/hashtag_skill.md`.
+### Core Foundation (Used on EVERY generation)
+No matter what you generate, the AI *always* runs these skills first to ensure brand compliance:
+*   `color_system_skill.md` - Enforces pure Elastic Hex Codes and prevents forbidden color combinations.
+*   `grid_alignment_skill.md` - Enforces the 12-column fluid grid and minimum 48px margins.
+*   `visual_hierarchy_skill.md` - Ensures the viewer instantly knows what the event is about within 0.5 seconds.
+*   `accessibility_skill.md` - Ensures high-contrast and generates alt-text for social media.
 
-Everything is modular. If the brand colors change, we only update `config/colors.json` and the entire ecosystem adapts.
+### Scenario: The "Speaker Reveal" Poster
+If you ask the AI to generate a "Speaker Reveal" graphic, it dynamically combines:
+1.  **`speaker_skill.md`**: Applies a high-contrast brutalist frame to the headshot.
+2.  **`headline_skill.md`**: Enforces massive, bold typography for the speaker's name.
+3.  **`color_system_skill.md`**: Colors the text `elastic_pink` to highlight the human element.
+
+### Scenario: The "Registration Countdown"
+If you are generating a "3 Days Left" reminder for Twitter, the AI chains:
+1.  **`countdown_skill.md`**: Creates a massive, unmissable numerical layout (e.g., a giant "3").
+2.  **`twitter_post_skill.md`**: Adjusts the layout spacing for a 16:9 Twitter aspect ratio.
+3.  **`cta_skill.md`**: Adds an unmissable `elastic_yellow` "Register Now" button at the bottom.
+
+### Scenario: The "Post-Event LinkedIn Carousel"
+When generating a multi-slide carousel recap:
+1.  **`linkedin_carousel_skill.md`**: Breaks the content into 1080x1080 swipeable squares with a progress indicator.
+2.  **`recap_skill.md`**: Extracts the best quotes and metrics from your JSON data.
+3.  **`copywriting_skill.md` & `hashtag_skill.md`**: Generates highly engaging, algorithm-friendly post text.
+
+### Why is it built this way?
+If Elastic updates their brand colors tomorrow, we don't need to rewrite 60 prompts. We simply update `config/colors.json`, and the entire ecosystem—from Speaker Cards to LinkedIn Carousels—instantly adapts!
 
 ---
 
