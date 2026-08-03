@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://images.contentstack.io/v3/assets/bltefdd0b53724fa2ce/blt72007ee23c6f0578/657cd35c75e2f75e3a0de739/Logo-elastic-horiz-color.svg" alt="Elastic Logo" width="400">
+  <img src="https://s206.q4cdn.com/471820867/files/design/site_logo/iAlZN6L-DJ-ONEMQIKAVRQ.png" alt="Elastic Logo" width="400">
 
   # Elastic Community Studio 🎨
   
