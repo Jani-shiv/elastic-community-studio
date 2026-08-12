@@ -1,0 +1,28 @@
+{
+  "name": "elastic-community-studio",
+  "version": "1.0.0",
+  "description": "<div align=\"center\">\r   <img src=\"https://s206.q4cdn.com/471820867/files/design/site_logo/iAlZN6L-DJ-ONEMQIKAVRQ.png\" alt=\"Elastic Logo\" width=\"400\">",
+  "main": "index.js",
+  "directories": {
+    "doc": "docs",
+    "example": "examples"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Jani-shiv/elastic-community-studio.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Jani-shiv/elastic-community-studio/issues"
+  },
+  "homepage": "https://github.com/Jani-shiv/elastic-community-studio#readme",
+  "dependencies": {
+    "@vercel/analytics": "^2.0.1"
+  }
+}
