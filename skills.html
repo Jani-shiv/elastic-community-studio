@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Elastic Community Studio | Skills</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <header class="fixed-header">
+        <div class="header-left">
+            <img src="https://s206.q4cdn.com/471820867/files/design/site_logo/iAlZN6L-DJ-ONEMQIKAVRQ.png" alt="Elastic Logo" class="logo">
+            <h1>Community Studio</h1>
+        </div>
+        <nav class="brutal-nav">
+            <a href="index.html">Home</a>
+            <a href="methods.html">How to Use</a>
+            <a href="commands.html">Slash Commands</a>
+            <a href="skills.html" class="active">Modular Skills</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="brutal-glass-card">
+            <h2>🧩 How Skills Work</h2>
+            <p>This repository contains over <strong>60+ modular skills</strong> inside the <code>skills/</code> folder. These are not just generic prompts; they are isolated, laser-focused design instructions.</p>
+            <p>The true power of the Elastic Community Studio is <strong>Skill Combination</strong>. The AI dynamically stitches these skills together based on the specific asset you request.</p>
+
+            <h3>Core Foundation (Used on EVERY generation)</h3>
+            <ul style="margin-left: 20px; font-weight: 700; line-height: 2;">
+                <li><code>color_system_skill.md</code> - Enforces pure Elastic Hex Codes.</li>
+                <li><code>grid_alignment_skill.md</code> - Enforces the 12-column fluid grid.</li>
+                <li><code>visual_hierarchy_skill.md</code> - Ensures instant viewer comprehension.</li>
+                <li><code>accessibility_skill.md</code> - Ensures high-contrast and alt-text.</li>
+            </ul>
+
+            <h3>Scenario: The "Speaker Reveal" Poster</h3>
+            <p>If you ask the AI to generate a "Speaker Reveal" graphic, it dynamically combines:</p>
+            <ol style="margin-left: 20px; font-weight: 700; line-height: 2; margin-bottom: 20px;">
+                <li><code>speaker_skill.md</code>: Applies a high-contrast brutalist frame.</li>
+                <li><code>headline_skill.md</code>: Enforces massive, bold typography.</li>
+                <li><code>color_system_skill.md</code>: Colors the text <span style="color: var(--elastic-pink);">elastic_pink</span>.</li>
+            </ol>
+            
+            <p style="background: var(--elastic-yellow); padding: 15px; border: 3px solid var(--border-dark); font-weight: 800;">
+                Why is it built this way? If Elastic updates their brand colors tomorrow, we simply update <code>config/colors.json</code>, and the entire ecosystem instantly adapts!
+            </p>
+        </section>
+    </main>
+
+    <footer class="fixed-footer">
+        <p>Developed by <a href="https://www.linkedin.com/in/shiv-jani/" target="_blank" class="author-link">Shiv Jani</a></p>
+        <p><a href="https://github.com/Jani-shiv/elastic-community-studio" target="_blank" class="repo-link">⭐ Star & Fork on GitHub</a></p>
+    </footer>
+
+</body>
+</html>

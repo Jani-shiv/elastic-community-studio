@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Elastic Community Studio | How to Use</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <header class="fixed-header">
+        <div class="header-left">
+            <img src="https://s206.q4cdn.com/471820867/files/design/site_logo/iAlZN6L-DJ-ONEMQIKAVRQ.png" alt="Elastic Logo" class="logo">
+            <h1>Community Studio</h1>
+        </div>
+        <nav class="brutal-nav">
+            <a href="index.html">Home</a>
+            <a href="methods.html" class="active">How to Use</a>
+            <a href="commands.html">Slash Commands</a>
+            <a href="skills.html">Modular Skills</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="brutal-glass-card">
+            <h2>🚀 Three Ways to Generate</h2>
+            <p>Because this is a Design Operating System, you must load the rules into your AI environment before asking it to generate designs.</p>
+            
+            <div class="method-grid">
+                <div class="method-card">
+                    <h3>1. ChatGPT (Custom GPT)</h3>
+                    <p>Load the system instructions to generate copy, prompts, or analyze data.</p>
+                    <ol style="margin-left: 20px; font-weight: 700;">
+                        <li>Open <code>docs/chatgpt_custom_instructions.txt</code></li>
+                        <li>Go to <strong>ChatGPT > Explore GPTs > Create</strong></li>
+                        <li>Paste as Custom Instructions.</li>
+                    </ol>
+                </div>
+
+                <div class="method-card">
+                    <h3>2. IDE Agents (Claude Code, Cursor)</h3>
+                    <p>Point your AI directly to the framework locally.</p>
+                    <p style="font-style: italic; background: rgba(255,255,255,0.7); padding: 10px; border: 2px solid #000;">
+                        "Read agent/agent.md and config/colors.json. Look at the Speaker Reveal prompt. Generate a new SVG poster for John Doe..."
+                    </p>
+                </div>
+
+                <div class="method-card">
+                    <h3>3. Local CLI Generation</h3>
+                    <p>Render Neo-Brutalist SVGs instantly on your machine from JSON.</p>
+                    <pre><code>python scripts/render_svg.py examples/ahmedabad_meetup.json
+                        
+# For dark glassmorphism:
+--style minimalist-dark</code></pre>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="fixed-footer">
+        <p>Developed by <a href="https://www.linkedin.com/in/shiv-jani/" target="_blank" class="author-link">Shiv Jani</a></p>
+        <p><a href="https://github.com/Jani-shiv/elastic-community-studio" target="_blank" class="repo-link">⭐ Star & Fork on GitHub</a></p>
+    </footer>
+
+</body>
+</html>
