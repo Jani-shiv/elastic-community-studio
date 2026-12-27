@@ -43,10 +43,10 @@ Once loaded, you can talk to ChatGPT normally, or use these instant shortcuts to
 ### Method 2: Direct Local Generation (VS Code / CLI)
 If you have a JSON file containing your event data (see `schemas/event_schema.json`), you can generate a **Neo-Brutalist SVG Poster** directly on your machine without an external renderer!
 
-1. Prepare your event data matching the schema (e.g., `examples/bangalore_meetup.json`).
+1. Prepare your event data matching the schema (e.g., `examples/ahmedabad_meetup.json`).
 2. Run the included Python rendering engine:
    ```bash
-   python scripts/render_svg.py examples/bangalore_meetup.json
+   python scripts/render_svg.py examples/ahmedabad_meetup.json
    ```
    *(To use the dark glassmorphism style, run with `--style minimalist-dark`)*
 3. The script will instantly output an SVG to the `output/` folder. Click on the `.svg` file in VS Code for an instant, infinitely scalable visual preview!

@@ -3,6 +3,7 @@ import sys
 import os
 import argparse
 import textwrap
+from xml.sax.saxutils import escape as xml_escape
 
 def load_json(filepath):
     with open(filepath, 'r', encoding='utf-8') as f:
@@ -25,12 +26,12 @@ def generate_svg(event_data, colors):
     black = neutrals.get('black', '#111827')
     dark_gray = neutrals.get('dark_gray', '#475569')
 
-    title = event_data.get('title', 'Elastic Meetup')
-    date = event_data.get('date', 'TBD')
-    time = event_data.get('time', 'TBD')
-    venue = event_data.get('venue', 'Elastic HQ')
-    city = event_data.get('city', 'Global')
-    user_group = event_data.get('user_group', 'Elastic User Group')
+    title = xml_escape(str(event_data.get('title', 'Elastic Meetup')))
+    date = xml_escape(str(event_data.get('date', 'TBD')))
+    time = xml_escape(str(event_data.get('time', 'TBD')))
+    venue = xml_escape(str(event_data.get('venue', 'Elastic HQ')))
+    city = xml_escape(str(event_data.get('city', 'Global')))
+    user_group = xml_escape(str(event_data.get('user_group', 'Elastic User Group')))
 
     # Manual SVG Text Wrapping for PERFECT rendering across all tools (Figma, Canva, Image Viewers)
     # foreignObject is notoriously buggy outside of web browsers.
