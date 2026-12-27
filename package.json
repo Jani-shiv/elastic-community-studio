@@ -1,22 +1,29 @@
 {
   "name": "elastic-community-studio",
   "version": "1.0.0",
-  "description": "<div align=\"center\">\r   <img src=\"https://s206.q4cdn.com/471820867/files/design/site_logo/iAlZN6L-DJ-ONEMQIKAVRQ.png\" alt=\"Elastic Logo\" width=\"400\">",
-  "main": "index.js",
+  "description": "Design automation framework for Elastic User Group meetups: brand-compliant posters from event JSON.",
   "directories": {
     "doc": "docs",
     "example": "examples"
   },
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "test": "python3 -m unittest discover -s tests -v",
+    "poster": "python3 scripts/render_svg.py examples/ahmedabad_meetup.json"
   },
   "repository": {
     "type": "git",
     "url": "git+https://github.com/Jani-shiv/elastic-community-studio.git"
   },
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
+  "keywords": [
+    "elastic",
+    "community",
+    "meetup",
+    "poster",
+    "svg",
+    "design"
+  ],
+  "author": "Shiv Jani",
+  "license": "MIT",
   "type": "commonjs",
   "bugs": {
     "url": "https://github.com/Jani-shiv/elastic-community-studio/issues"
